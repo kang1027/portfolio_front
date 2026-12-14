@@ -9,7 +9,7 @@ const bear: BearData[] = [
       {
         id: "about-me",
         title: "About Me",
-        file: "markdown/about-me.md?v=20260918-2",
+        file: "markdown/about-me.md?v=20261214",
         icon: "i-fa-solid:user",
         excerpt: "Rust와 React Native로 서비스를 만들고 운영하는 풀스택 개발자입니다..."
       },
@@ -121,7 +121,7 @@ const bear: BearData[] = [
       {
         id: "exp-freelance",
         title: "개인사업자 · 프리랜서",
-        file: "markdown/exp-freelance.md?v=20260918",
+        file: "markdown/exp-freelance.md?v=20261214",
         icon: "i-fa-solid:laptop-code",
         excerpt: "2025.07~. 개인사업자로 외주 개발과 자체 제품 개발 병행..."
       },
