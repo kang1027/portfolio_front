@@ -31,7 +31,7 @@ Contact me by:
 
 ## History
 
-### 2018~2020
+### 2019~2022
 
 - **분당경영고등학교(BMH) 수석 졸업**
 - 자격증 취득
@@ -48,16 +48,16 @@ Contact me by:
 - 게임젬 아카데미 수료
   - [MintCondition](https://github.com/kang1027/MintCondition) 로직 개발
 
-### 2020~2021
+### 2021~2022
 
-- **[주성엔지니어링(주) R&D센터](https://www.jusung.com/document/domestic_branch) 정보기술팀 근무**
+- **[주성엔지니어링(주) R&D센터](https://www.jusung.com/document/domestic_branch) 정보기술팀 근무 (2021.10 ~ 2022.05)**
   - ERP/PLM 관리자
   - 신규 그룹웨어 데이터 입력 자동화 프로그램 개발
   - 퇴사자 업무 처리 자동화 프로그램 개발
 
-### 2022~2023
+### 2023
 
-- **상명대학교(서울) 휴먼AI공학 1학년 이수**
+- **상명대학교(서울) 컴퓨터과학과 1학년 이수**
   - 동아리 활동
     - 이니로 중앙 동아리 (Spring Study)
     - SK-Lookie 연합 동아리

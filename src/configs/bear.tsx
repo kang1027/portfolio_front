@@ -135,9 +135,9 @@ const bear: BearData[] = [
       {
         id: "exp-jusung",
         title: "주성엔지니어링",
-        file: "markdown/exp-jusung.md",
+        file: "markdown/exp-jusung.md?v=20261214",
         icon: "i-fa-solid:industry",
-        excerpt: "2020~2021. R&D센터 정보기술팀 ERP/PLM 관리자 및 자동화 개발..."
+        excerpt: "2021.10~2022.05. R&D센터 정보기술팀 ERP/PLM 관리자 및 자동화 개발..."
       }
     ]
   }
