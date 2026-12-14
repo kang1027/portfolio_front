@@ -28,6 +28,15 @@ const bear: BearData[] = [
     icon: "i-octicon:repo",
     md: [
       {
+        id: "gonghunt",
+        title: "공모전헌터",
+        file: "markdown/gonghunt.md?v=20261214",
+        icon: "i-fa-solid:trophy",
+        excerpt:
+          "개발자 공모전을 한곳에 모으고 조건이 맞는 팀을 이어 주는 AI 기반 팀 매칭 플랫폼...",
+        link: "https://gonghunt.com"
+      },
+      {
         id: "namo",
         title: "Namo",
         file: "markdown/namo.md?v=20260918",

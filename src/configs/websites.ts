@@ -34,6 +34,12 @@ const websites: WebsitesData = {
     title: "Projects",
     sites: [
       {
+        id: "gonghunt",
+        title: "공모전헌터",
+        img: "img/sites/gonghunt.png",
+        link: "https://gonghunt.com"
+      },
+      {
         id: "omninews",
         title: "OmniNews",
         img: "img/sites/omninews.png",

@@ -2,6 +2,12 @@ import type { LaunchpadData } from "~/types";
 
 const launchpadApps: LaunchpadData[] = [
   {
+    id: "gonghunt",
+    title: "공모전헌터",
+    img: "img/sites/gonghunt.png",
+    link: "https://gonghunt.com"
+  },
+  {
     id: "weave",
     title: "Weave",
     img: "https://raw.githubusercontent.com/kang1027/Weave/main/assets/logo.svg",
